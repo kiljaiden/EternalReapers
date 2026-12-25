@@ -13,6 +13,10 @@ El addon de la hermandad **Eternal Reapers**, de UltimoWoW. Reúne su moneda, su
 
 Está pensado para los miembros de Eternal Reapers.
 
+<p align="center">
+  <img src="captura.png" alt="Eternal Reapers en el juego" width="900">
+</p>
+
 ## Funciones
 
 ### Eternal Coins
