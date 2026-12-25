@@ -1,0 +1,14 @@
+## Interface: 30300
+## Title: |cff5ec8d8Eternal|r |cffc9a227Reapers|r |cff94a0a8Oficial|r
+## Notes: Herramientas de oficial de Eternal Reapers. Se carga sola si eres oficial.
+## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## Version: 4.3.1
+## X-License: Todos los derechos reservados (ver LICENCIA.txt)
+## Dependencies: EternalReapers
+## LoadOnDemand: 1
+
+Init.lua
+Modules\Command.lua
+Modules\Loot.lua
+Modules\Admin.lua
+Modules\Manage.lua

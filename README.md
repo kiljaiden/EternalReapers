@@ -9,7 +9,7 @@ El addon de la hermandad **Eternal Reapers**, de UltimoWoW. Reúne su moneda, su
 ![versión](https://img.shields.io/badge/versión-4.3.2-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
 
 > [!NOTE]
-> Los archivos de descarga se subirán pronto. Esta página ya explica todo lo que ofrece el addon.
+> **[Descargar la versión 4.3.2](https://github.com/kiljaiden/EternalReapers/releases/latest)**
 
 Está pensado para los miembros de Eternal Reapers.
 
@@ -69,7 +69,7 @@ Está pensado para los miembros de Eternal Reapers.
 
 ## Instalación
 
-1. Descarga el archivo cuando esté disponible y descomprímelo.
+1. Descarga el ZIP de la [última versión](https://github.com/kiljaiden/EternalReapers/releases/latest) y descomprímelo.
 2. Copia estas carpetas en `World of Warcraft/Interface/AddOns`:
    - `EternalReapers`
    - `EternalReapers_Oficial`

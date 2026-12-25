@@ -1,0 +1,62 @@
+## Interface: 30300
+## Title: |cff5ec8d8Eternal|r |cffc9a227Reapers|r
+## Notes: Addon de la hermandad Eternal Reapers: Eternal Coins, convocatorias, reservas, mesa de botín, misiones, mercado y más.
+## Notes-esES: Addon de la hermandad Eternal Reapers: Eternal Coins, convocatorias, reservas, mesa de botín, misiones, mercado y más.
+## Notes-esMX: Addon de la hermandad Eternal Reapers: Eternal Coins, convocatorias, reservas, mesa de botín, misiones, mercado y más.
+## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## Version: 4.3.2
+## X-License: Todos los derechos reservados (ver LICENCIA.txt)
+## SavedVariables: EternalReapersData, EternalReapersDB
+## X-Category: Guild
+
+embeds.xml
+
+Core\Init.lua
+Core\Events.lua
+Core\Util.lua
+Core\Ledger.lua
+Core\Roster.lua
+Core\Perm.lua
+Core\Store.lua
+Core\Comm.lua
+Core\Sync.lua
+Core\Cache.lua
+
+Data\Raids.lua
+Data\Items.lua
+Data\ItemNames.lua
+
+UI\Kit.lua
+UI\Dialogs.lua
+UI\Shell.lua
+
+Modules\EC\ECLogic.lua
+Modules\Players\PlayersLogic.lua
+Modules\Players\Players.lua
+Modules\Players\ChronicleMarkup.lua
+Modules\EC\EC.lua
+Modules\Loot\LootData.lua
+Modules\Raids\BossKills.lua
+Modules\Raids\Events.lua
+Modules\Raids\Comp.lua
+Modules\Raids\Locks.lua
+Modules\Loot\SoftRes.lua
+Modules\Loot\History.lua
+Modules\Loot\LootTable.lua
+Modules\Loot\Codex.lua
+Modules\Loot\Trade.lua
+Modules\Guild\Life.lua
+Modules\Guild\Legends.lua
+Modules\Guild\RecruitLogic.lua
+Modules\Guild\Recruit.lua
+Modules\Guild\LFM.lua
+Modules\Guild\Chat.lua
+Modules\Missions\Catalog.lua
+Modules\Missions\Missions.lua
+Modules\Economy\Market.lua
+Modules\Economy\Bank.lua
+Modules\Players\Story.lua
+Modules\Players\Titles.lua
+Modules\Home.lua
+Modules\Settings.lua
+Core\Officer.lua
