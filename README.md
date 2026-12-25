@@ -6,10 +6,10 @@
 
 El addon de la hermandad **Eternal Reapers**, de UltimoWoW. Reúne su moneda, sus bandas, su botín y su vida diaria.
 
-![versión](https://img.shields.io/badge/versión-4.3.2-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
+![versión](https://img.shields.io/badge/versión-4.3.3-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
 
 > [!NOTE]
-> **[Descargar la versión 4.3.2](https://github.com/kiljaiden/EternalReapers/releases/latest)**
+> **[Descargar la versión 4.3.3](https://github.com/kiljaiden/EternalReapers/releases/latest)**
 
 Está pensado para los miembros de Eternal Reapers.
 
@@ -81,7 +81,7 @@ Está pensado para los miembros de Eternal Reapers.
 
 ## Versión Lite
 
-También habrá una versión Lite (1.0.0), más sencilla y ligera, en la carpeta `EternalReapersLite`.
+También habrá una versión Lite (1.0.1), más sencilla y ligera, en la carpeta `EternalReapersLite`.
 
 ## Familia Hermandades
 

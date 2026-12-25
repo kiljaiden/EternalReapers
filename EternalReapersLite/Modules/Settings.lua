@@ -61,6 +61,17 @@ function page:build(f)
     end)
     fd:SetPoint("TOPLEFT", 0, y - 16)
     y = y - 56
+    local bl = K:Text(f, 11, COL.dim or COL.text)
+    bl:SetPoint("TOPLEFT", 0, y)
+    bl:SetText("Barras")
+    local bd = K:Dropdown(f, 300, function() return K:BarList() end, function() return s.bar or "" end, function(v)
+        s.bar = v
+        K.BAR = (v ~= "") and v or K.BAR_BASE
+        ER:Rebuild()
+        ER:Show("settings")
+    end)
+    bd:SetPoint("TOPLEFT", 0, y - 16)
+    y = y - 56
     local reset = K:Button(f, "Centrar la ventana", 160, 24, "ghost")
     reset:SetPoint("TOPLEFT", 0, y)
     reset:OnClick(function()

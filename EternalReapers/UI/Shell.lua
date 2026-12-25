@@ -546,3 +546,23 @@ ER:Section({ key = "loot", title = "Botín", order = 4 })
 ER:Section({ key = "economy", title = "Economía", order = 5 })
 ER:Section({ key = "command", title = "Mando (oficiales)", order = 6 })
 ER:Section({ key = "you", title = "Ayuda", order = 9 })
+
+-- Registro común de estilo (lo administra JaidenUI+). "" y 1 son los valores de serie.
+do
+    local E = _G.WargamesEstilo or {}; _G.WargamesEstilo = E; E.addons = E.addons or {}
+    E.addons["EternalReapers"] = {
+        claves = function() return { font = true, letra = true, barra = true, escala = true } end,
+        leer = function()
+            local s = ER.settings; if not s then return end
+            return { font = s.font or "", letra = (s.fontScale or 1.08) / 1.08, barra = s.bar or "", escala = s.scale or 1 }
+        end,
+        poner = function(t)
+            local s = ER.settings; if not s then return end
+            if t.font then s.font = t.font; K.FONT = t.font ~= "" and t.font or K.FONT_BASE end
+            if t.letra then s.fontScale = math.max(0.95, math.min(1.3, 1.08 * t.letra)); K.FONT_SCALE = s.fontScale end
+            if t.barra then s.bar = t.barra; K.BAR = t.barra ~= "" and t.barra or K.BAR_BASE end
+            if t.escala then s.scale = math.max(0.85, t.escala); if main then main:SetScale(s.scale) end end
+            if main and (t.font or t.letra or t.barra) then ER:Rebuild() end
+        end,
+    }
+end

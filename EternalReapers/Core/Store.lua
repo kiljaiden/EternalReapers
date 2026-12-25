@@ -167,6 +167,7 @@ ER:On("ADDON_LOADED", function(name)
     if ER.Kit then
         ER.Kit.FONT_SCALE = sv.settings.fontScale or 1.08
         if sv.settings.font and sv.settings.font ~= "" then ER.Kit.FONT = sv.settings.font end
+        if (sv.settings.bar or "") ~= "" then ER.Kit.BAR = sv.settings.bar end
     end
     ER:Fire("ER_LOADED")
 end)

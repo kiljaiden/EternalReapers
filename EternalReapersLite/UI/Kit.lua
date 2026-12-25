@@ -29,6 +29,12 @@ function K:FontList()
     return list
 end
 K.BAR = ER.MEDIA .. "bar"
+K.BAR_BASE = K.BAR
+function K:BarList()
+    local list, LSM = { { value = "", text = "La de serie" } }, LibStub and LibStub("LibSharedMedia-3.0", true)
+    for _, n in ipairs(LSM and LSM:List("statusbar") or {}) do local p = LSM:Fetch("statusbar", n); if p then list[#list + 1] = { value = p, text = n } end end
+    return list
+end
 
 local function Show(f, on) if on then f:Show() else f:Hide() end end
 K.Show = Show

@@ -4,10 +4,10 @@
 ## Notes-esES: Versión ligera del addon de la hermandad: tus Eternal Coins, convocatorias, reservas, botín y misiones en una ventana pequeña. Si el completo está activado, se queda en reposo.
 ## Notes-esMX: Versión ligera del addon de la hermandad: tus Eternal Coins, convocatorias, reservas, botín y misiones en una ventana pequeña. Si el completo está activado, se queda en reposo.
 ## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
-## Version: 1.0.0
-## X-License: Todos los derechos reservados (ver LICENCIA.txt)
+## Version: 1.0.1
 ## OptionalDeps: EternalReapers
 ## SavedVariables: EternalReapersLiteData
+## X-License: Todos los derechos reservados (ver LICENCIA.txt)
 ## X-Category: Guild
 
 embeds.xml

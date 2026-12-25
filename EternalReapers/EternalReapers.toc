@@ -4,7 +4,7 @@
 ## Notes-esES: Addon de la hermandad Eternal Reapers: Eternal Coins, convocatorias, reservas, mesa de botín, misiones, mercado y más.
 ## Notes-esMX: Addon de la hermandad Eternal Reapers: Eternal Coins, convocatorias, reservas, mesa de botín, misiones, mercado y más.
 ## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
-## Version: 4.3.2
+## Version: 4.3.3
 ## X-License: Todos los derechos reservados (ver LICENCIA.txt)
 ## SavedVariables: EternalReapersData, EternalReapersDB
 ## X-Category: Guild

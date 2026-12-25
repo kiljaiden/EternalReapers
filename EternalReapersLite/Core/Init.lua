@@ -12,7 +12,7 @@ ns.Data = ns.Data or {}
 ER.Data = ns.Data
 
 ER.ADDON = ADDON
-ER.VERSION = "Lite 1.0.0"
+ER.VERSION = "Lite 1.0.1"
 ER.AUTHOR = "Creado por Don Arequipa - Líder de la Comunidad Wargames"
 ER.GUILD_NAME = "Eternal Reapers"
 ER.PREFIX = "EDR4"
